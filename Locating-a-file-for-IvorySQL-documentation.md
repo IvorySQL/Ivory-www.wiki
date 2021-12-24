@@ -1,6 +1,4 @@
 
-# Locating a file for IvorySQL documentation
-
 Ivorysql-www repository contains the documentation for IvorySQL. Currently the
 documentation is localized for English and Chinese language.  
 
